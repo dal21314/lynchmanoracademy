@@ -1,534 +1,1020 @@
 {
   "school": "Lynch Manor Academy",
-  "schoolYear": "2025–2026",
-  "weekStart": "2026-06-08",
-  "weekEnd": "2026-06-12",
-  "weekLabel": "Week of June 8, 2026 – June 12, 2026",
-  "generatedAt": "2026-06-08T01:25:25.006Z",
+  "schoolYear": "2026–2027",
+  "weekStart": "2026-12-14",
+  "weekEnd": "2026-12-18",
+  "weekLabel": "Week of December 14, 2026 – December 18, 2026",
+  "generatedAt": "2026-12-12T23:54:56.930Z",
   "students": [
     {
       "name": "Collin",
-      "grade": "Kindergarten",
-      "days": [
-        {
-          "day": "Monday",
-          "date": "2026-06-08",
-          "dateLabel": "June 8, 2026",
-          "dayNumber": 177,
-          "schedule": [
-            {
-              "time": "10:00a",
-              "period": "First Period",
-              "subject": "Morning Huddle",
-              "title": "Calendar and Weather"
-            },
-            {
-              "time": "10:30a",
-              "period": "Second Period",
-              "subject": "Spelling / Phonics",
-              "title": "(to be determined)"
-            },
-            {
-              "time": "11:00a",
-              "period": "Third Period",
-              "subject": "Reading",
-              "title": "(to be determined)"
-            },
-            {
-              "time": "11:30a",
-              "period": "Fourth Period",
-              "subject": "Writing",
-              "title": "(to be determined)"
-            },
-            {
-              "time": "12:00p",
-              "period": "Fifth Period",
-              "subject": "Math",
-              "title": "(to be determined)"
-            },
-            {
-              "time": "12:30p",
-              "period": "Lunch / Recess",
-              "subject": "Lunch / Recess",
-              "title": "Chef's Choice"
-            },
-            {
-              "time": "2:00p",
-              "period": "Sixth Period",
-              "subject": "Science or Social Studies",
-              "title": "(to be determined)"
-            },
-            {
-              "time": "2:30p",
-              "period": "Seventh Period",
-              "subject": "Art or Music",
-              "title": "(to be determined)"
-            },
-            {
-              "time": "3:00p",
-              "period": "Eighth Period",
-              "subject": "Clean-up / Snack / Reading",
-              "title": "Clean-up / Snack / Reading"
-            }
-          ]
-        },
-        {
-          "day": "Tuesday",
-          "date": "2026-06-09",
-          "dateLabel": "June 9, 2026",
-          "dayNumber": 178,
-          "schedule": [
-            {
-              "time": "10:00a",
-              "period": "First Period",
-              "subject": "Morning Huddle",
-              "title": "Calendar and Weather"
-            },
-            {
-              "time": "10:30a",
-              "period": "Second Period",
-              "subject": "Spelling / Phonics",
-              "title": "(to be determined)"
-            },
-            {
-              "time": "11:00a",
-              "period": "Third Period",
-              "subject": "Reading",
-              "title": "(to be determined)"
-            },
-            {
-              "time": "11:30a",
-              "period": "Fourth Period",
-              "subject": "Writing",
-              "title": "(to be determined)"
-            },
-            {
-              "time": "12:00p",
-              "period": "Fifth Period",
-              "subject": "Math",
-              "title": "(to be determined)"
-            },
-            {
-              "time": "12:30p",
-              "period": "Lunch / Recess",
-              "subject": "Lunch / Recess",
-              "title": "Chef's Choice"
-            },
-            {
-              "time": "2:00p",
-              "period": "Sixth Period",
-              "subject": "Science or Social Studies",
-              "title": "(to be determined)"
-            },
-            {
-              "time": "2:30p",
-              "period": "Seventh Period",
-              "subject": "Art or Music",
-              "title": "(to be determined)"
-            },
-            {
-              "time": "3:00p",
-              "period": "Eighth Period",
-              "subject": "Clean-up / Snack / Reading",
-              "title": "Clean-up / Snack / Reading"
-            }
-          ]
-        },
-        {
-          "day": "Wednesday",
-          "date": "2026-06-10",
-          "dateLabel": "June 10, 2026",
-          "dayNumber": 179,
-          "schedule": [
-            {
-              "time": "10:00a",
-              "period": "First Period",
-              "subject": "Morning Huddle",
-              "title": "Calendar and Weather"
-            },
-            {
-              "time": "10:30a",
-              "period": "Second Period",
-              "subject": "Spelling / Phonics",
-              "title": "(to be determined)"
-            },
-            {
-              "time": "11:00a",
-              "period": "Third Period",
-              "subject": "Reading",
-              "title": "(to be determined)"
-            },
-            {
-              "time": "11:30a",
-              "period": "Fourth Period",
-              "subject": "Writing",
-              "title": "(to be determined)"
-            },
-            {
-              "time": "12:00p",
-              "period": "Fifth Period",
-              "subject": "Math",
-              "title": "(to be determined)"
-            },
-            {
-              "time": "12:30p",
-              "period": "Lunch / Recess",
-              "subject": "Lunch / Recess",
-              "title": "Chef's Choice"
-            },
-            {
-              "time": "2:00p",
-              "period": "Sixth Period",
-              "subject": "Science or Social Studies",
-              "title": "(to be determined)"
-            },
-            {
-              "time": "2:30p",
-              "period": "Seventh Period",
-              "subject": "Art or Music",
-              "title": "(to be determined)"
-            },
-            {
-              "time": "3:00p",
-              "period": "Eighth Period",
-              "subject": "Clean-up / Snack / Reading",
-              "title": "Clean-up / Snack / Reading"
-            }
-          ]
-        },
-        {
-          "day": "Thursday",
-          "date": "2026-06-11",
-          "dateLabel": "June 11, 2026",
-          "dayNumber": 180,
-          "schedule": [
-            {
-              "time": "10:00a",
-              "period": "First Period",
-              "subject": "Morning Huddle",
-              "title": "Calendar and Weather"
-            },
-            {
-              "time": "10:30a",
-              "period": "Second Period",
-              "subject": "Spelling / Phonics",
-              "title": "(to be determined)"
-            },
-            {
-              "time": "11:00a",
-              "period": "Third Period",
-              "subject": "Reading",
-              "title": "(to be determined)"
-            },
-            {
-              "time": "11:30a",
-              "period": "Fourth Period",
-              "subject": "Writing",
-              "title": "(to be determined)"
-            },
-            {
-              "time": "12:00p",
-              "period": "Fifth Period",
-              "subject": "Math",
-              "title": "(to be determined)"
-            },
-            {
-              "time": "12:30p",
-              "period": "Lunch / Recess",
-              "subject": "Lunch / Recess",
-              "title": "Chef's Choice"
-            },
-            {
-              "time": "2:00p",
-              "period": "Sixth Period",
-              "subject": "Science or Social Studies",
-              "title": "(to be determined)"
-            },
-            {
-              "time": "2:30p",
-              "period": "Seventh Period",
-              "subject": "Art or Music",
-              "title": "(to be determined)"
-            },
-            {
-              "time": "3:00p",
-              "period": "Eighth Period",
-              "subject": "Clean-up / Snack / Reading",
-              "title": "Clean-up / Snack / Reading"
-            }
-          ]
-        },
-        {
-          "day": "Friday",
-          "date": "2026-06-12",
-          "dateLabel": "June 12, 2026",
-          "schedule": [],
-          "note": "No school day scheduled"
-        }
-      ],
-      "spelling": []
-    },
-    {
-      "name": "Savannah",
       "grade": "1st Grade",
       "days": [
         {
           "day": "Monday",
-          "date": "2026-06-08",
-          "dateLabel": "June 8, 2026",
-          "dayNumber": 177,
+          "date": "2026-12-14",
+          "dateLabel": "December 14, 2026",
+          "dayNumber": 64,
           "schedule": [
             {
-              "time": "10:00a",
+              "time": "9:30a",
               "period": "First Period",
               "subject": "Morning Huddle",
-              "title": "Calendar and Weather"
+              "title": "Pledge of Allegiance · Calendar & Weather · Days of Note"
+            },
+            {
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "Faith & Devotion",
+              "title": "Whirl Kids Story Bible: Malachi's Words (p. 150)"
+            },
+            {
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "Day of Note",
+              "title": "Geminids Meteor Shower Peak"
+            },
+            {
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "Roman Space Telescope Check-in",
+              "title": "Roman Space Telescope Check-in — #15"
+            },
+            {
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "In the News",
+              "title": "New in the News"
+            },
+            {
+              "time": "10:00a",
+              "period": "Second Period",
+              "subject": "Spelling Words of the Week",
+              "title": "Spelling words for the week"
+            },
+            {
+              "time": "10:00a",
+              "period": "Second Period",
+              "subject": "Phonics",
+              "title": "(to be determined)"
             },
             {
               "time": "10:30a",
-              "period": "Second Period",
-              "subject": "Spelling / Phonics",
-              "title": "HOP 19/20 Review"
-            },
-            {
-              "time": "11:00a",
               "period": "Third Period",
               "subject": "Reading",
               "title": "Read book of choice"
             },
             {
-              "time": "11:30a",
+              "time": "11:00a",
               "period": "Fourth Period",
-              "subject": "Writing",
-              "title": "Author's Workshop Day 6 of 9"
+              "subject": "Writing & Handwriting",
+              "title": "How-to writing: simple steps"
+            },
+            {
+              "time": "11:30a",
+              "period": "Fifth Period",
+              "subject": "Tech / Digital Skills",
+              "title": "Next lesson on typing.com"
+            },
+            {
+              "time": "11:30a",
+              "period": "Fifth Period",
+              "subject": "Tech / Digital Skills",
+              "title": "(to be determined)"
             },
             {
               "time": "12:00p",
-              "period": "Fifth Period",
-              "subject": "Math",
-              "title": "End-of-Year \"Math Olympics\" Review"
-            },
-            {
-              "time": "12:30p",
               "period": "Lunch / Recess",
               "subject": "Lunch / Recess",
               "title": "Chef's Choice"
             },
             {
-              "time": "2:00p",
+              "time": "1:00p",
               "period": "Sixth Period",
-              "subject": "Science or Social Studies",
+              "subject": "Math",
+              "title": "IM G1 U6, Section A, Lesson 1: Compare Lengths"
+            },
+            {
+              "time": "1:00p",
+              "period": "Sixth Period",
+              "subject": "Math",
+              "title": "IM G1 U6, Section A, Lesson 2: Compare the Lengths of Objects Indirectly"
+            },
+            {
+              "time": "1:00p",
+              "period": "Sixth Period",
+              "subject": "Math",
+              "title": "IM G1 U6, Section A, Lesson 3: Choose Objects to Compare Length Indirectly"
+            },
+            {
+              "time": "1:00p",
+              "period": "Sixth Period",
+              "subject": "Math",
+              "title": "Math Fundamentals Step 5 — Subtraction Practice"
+            },
+            {
+              "time": "1:30p",
+              "period": "Seventh Period",
+              "subject": "Social Studies",
+              "title": "Tuttle twins Americas Story 1215-1776 cont."
+            },
+            {
+              "time": "1:30p",
+              "period": "Seventh Period",
+              "subject": "Science",
               "title": "(to be determined)"
+            },
+            {
+              "time": "1:30p",
+              "period": "Seventh Period",
+              "subject": "Science",
+              "title": "Kitchen Chemistry"
+            },
+            {
+              "time": "1:30p",
+              "period": "Seventh Period",
+              "subject": "Science",
+              "title": "Why leaves change color"
+            },
+            {
+              "time": "2:00p",
+              "period": "Eighth Period",
+              "subject": "PE & Health/Safety",
+              "title": "NEX Movement Game"
+            },
+            {
+              "time": "2:00p",
+              "period": "Eighth Period",
+              "subject": "PE & Health/Safety",
+              "title": "Health & Safety — Healthy Eating & School Lunch"
+            },
+            {
+              "time": "2:00p",
+              "period": "Eighth Period",
+              "subject": "PE & Health/Safety",
+              "title": "Health & Safety — Sleep"
             },
             {
               "time": "2:30p",
-              "period": "Seventh Period",
-              "subject": "Art or Music",
-              "title": "(to be determined)"
-            },
-            {
-              "time": "3:00p",
-              "period": "Eighth Period",
-              "subject": "Clean-up / Snack / Reading",
-              "title": "Clean-up / Snack / Reading"
+              "period": "Ninth Period",
+              "subject": "Music",
+              "title": "fast/slow songs"
             }
           ]
         },
         {
           "day": "Tuesday",
-          "date": "2026-06-09",
-          "dateLabel": "June 9, 2026",
-          "dayNumber": 178,
+          "date": "2026-12-15",
+          "dateLabel": "December 15, 2026",
+          "dayNumber": 65,
           "schedule": [
             {
-              "time": "10:00a",
+              "time": "9:30a",
               "period": "First Period",
               "subject": "Morning Huddle",
-              "title": "Calendar and Weather"
+              "title": "Pledge of Allegiance · Calendar & Weather · Days of Note"
             },
             {
-              "time": "10:30a",
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "Faith & Devotion",
+              "title": "Whirl Kids Story Bible: Jesus Blesses Children (p. 246)"
+            },
+            {
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "In the News",
+              "title": "New in the News"
+            },
+            {
+              "time": "10:00a",
               "period": "Second Period",
-              "subject": "Spelling / Phonics",
+              "subject": "Spelling Words of the Week",
+              "title": "Spelling words for the week"
+            },
+            {
+              "time": "10:00a",
+              "period": "Second Period",
+              "subject": "Phonics",
               "title": "(to be determined)"
             },
             {
-              "time": "11:00a",
+              "time": "10:30a",
               "period": "Third Period",
               "subject": "Reading",
               "title": "Read book of choice"
             },
             {
-              "time": "11:30a",
+              "time": "11:00a",
               "period": "Fourth Period",
-              "subject": "Writing",
-              "title": "Author's Workshop Day 7 of 9"
+              "subject": "Writing & Handwriting",
+              "title": "How-to writing: simple steps"
+            },
+            {
+              "time": "11:30a",
+              "period": "Fifth Period",
+              "subject": "Tech / Digital Skills",
+              "title": "What I share / don’t share online; tag Advent days"
             },
             {
               "time": "12:00p",
-              "period": "Fifth Period",
-              "subject": "Math",
-              "title": "(to be determined)"
-            },
-            {
-              "time": "12:30p",
               "period": "Lunch / Recess",
               "subject": "Lunch / Recess",
               "title": "Chef's Choice"
             },
             {
-              "time": "2:00p",
+              "time": "1:00p",
               "period": "Sixth Period",
-              "subject": "Science or Social Studies",
-              "title": "(to be determined)"
+              "subject": "Math",
+              "title": "IM G1 U6, Section A, Lesson 4: Center Day 1"
+            },
+            {
+              "time": "1:30p",
+              "period": "Seventh Period",
+              "subject": "History",
+              "title": "Tuttle twins Americas Story 1215-1776 cont."
+            },
+            {
+              "time": "2:00p",
+              "period": "Eighth Period",
+              "subject": "PE & Health/Safety",
+              "title": "Movement — Foot Skills: Red Light Green Light"
             },
             {
               "time": "2:30p",
-              "period": "Seventh Period",
-              "subject": "Art or Music",
-              "title": "(to be determined)"
-            },
-            {
-              "time": "3:00p",
-              "period": "Eighth Period",
-              "subject": "Clean-up / Snack / Reading",
-              "title": "Clean-up / Snack / Reading"
+              "period": "Ninth Period",
+              "subject": "Art",
+              "title": "light & dark"
             }
           ]
         },
         {
           "day": "Wednesday",
-          "date": "2026-06-10",
-          "dateLabel": "June 10, 2026",
-          "dayNumber": 179,
+          "date": "2026-12-16",
+          "dateLabel": "December 16, 2026",
+          "dayNumber": 66,
           "schedule": [
             {
-              "time": "10:00a",
+              "time": "9:30a",
               "period": "First Period",
               "subject": "Morning Huddle",
-              "title": "Calendar and Weather"
+              "title": "Pledge of Allegiance · Calendar & Weather · Days of Note"
             },
             {
-              "time": "10:30a",
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "Faith & Devotion",
+              "title": "Whirl Kids Story Bible: Jews and Gentiles (p. 374)"
+            },
+            {
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "In the News",
+              "title": "New in the News"
+            },
+            {
+              "time": "10:00a",
               "period": "Second Period",
-              "subject": "Spelling / Phonics",
+              "subject": "Spelling Words of the Week",
+              "title": "Spelling words for the week"
+            },
+            {
+              "time": "10:00a",
+              "period": "Second Period",
+              "subject": "Phonics",
               "title": "(to be determined)"
             },
             {
-              "time": "11:00a",
+              "time": "10:30a",
               "period": "Third Period",
               "subject": "Reading",
               "title": "Read book of choice"
             },
             {
-              "time": "11:30a",
+              "time": "11:00a",
               "period": "Fourth Period",
-              "subject": "Writing",
-              "title": "Author's Workshop Day 8 of 9"
+              "subject": "Writing & Handwriting",
+              "title": "How-to with sequence words"
+            },
+            {
+              "time": "11:30a",
+              "period": "Fifth Period",
+              "subject": "Tech / Digital Skills",
+              "title": "What I share / don’t share online; tag Advent days"
             },
             {
               "time": "12:00p",
-              "period": "Fifth Period",
-              "subject": "Math",
-              "title": "(to be determined)"
-            },
-            {
-              "time": "12:30p",
               "period": "Lunch / Recess",
               "subject": "Lunch / Recess",
               "title": "Chef's Choice"
             },
             {
-              "time": "2:00p",
+              "time": "1:00p",
               "period": "Sixth Period",
-              "subject": "Science or Social Studies",
-              "title": "(to be determined)"
+              "subject": "Math",
+              "title": "IM G1 U6, Section B — Measure by Iterating up to 120 Length Units"
+            },
+            {
+              "time": "1:30p",
+              "period": "Seventh Period",
+              "subject": "Science",
+              "title": "Day & night; shadows across a day"
+            },
+            {
+              "time": "2:00p",
+              "period": "Eighth Period",
+              "subject": "PE & Health/Safety",
+              "title": "Health & Safety — Conflict Resolution"
             },
             {
               "time": "2:30p",
-              "period": "Seventh Period",
-              "subject": "Art or Music",
-              "title": "(to be determined)"
-            },
-            {
-              "time": "3:00p",
-              "period": "Eighth Period",
-              "subject": "Clean-up / Snack / Reading",
-              "title": "Clean-up / Snack / Reading"
+              "period": "Ninth Period",
+              "subject": "Music",
+              "title": "high/low review"
             }
           ]
         },
         {
           "day": "Thursday",
-          "date": "2026-06-11",
-          "dateLabel": "June 11, 2026",
-          "dayNumber": 180,
+          "date": "2026-12-17",
+          "dateLabel": "December 17, 2026",
+          "dayNumber": 67,
           "schedule": [
             {
-              "time": "10:00a",
+              "time": "9:30a",
               "period": "First Period",
               "subject": "Morning Huddle",
-              "title": "Calendar and Weather"
+              "title": "Pledge of Allegiance · Calendar & Weather · Days of Note"
+            },
+            {
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "Faith & Devotion",
+              "title": "Spark Story Bible: Mary Visits Elizabeth (p. 192)"
+            },
+            {
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "Day of Note",
+              "title": "Wright Brothers Day"
+            },
+            {
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "In the News",
+              "title": "New in the News"
+            },
+            {
+              "time": "10:00a",
+              "period": "Second Period",
+              "subject": "Spelling Words of the Week",
+              "title": "Spelling words for the week"
+            },
+            {
+              "time": "10:00a",
+              "period": "Second Period",
+              "subject": "Phonics",
+              "title": "(to be determined)"
             },
             {
               "time": "10:30a",
-              "period": "Second Period",
-              "subject": "Spelling / Phonics",
-              "title": "(to be determined)"
+              "period": "Third Period",
+              "subject": "Reading",
+              "title": "Read book of choice"
             },
             {
               "time": "11:00a",
-              "period": "Third Period",
-              "subject": "Reading",
-              "title": "(to be determined)"
+              "period": "Fourth Period",
+              "subject": "Writing & Handwriting",
+              "title": "How-to with sequence words"
             },
             {
               "time": "11:30a",
-              "period": "Fourth Period",
-              "subject": "Writing",
-              "title": "Author's Workshop Day 9 of 9"
+              "period": "Fifth Period",
+              "subject": "Tech / Digital Skills",
+              "title": "What I share / don’t share online; tag Advent days"
             },
             {
               "time": "12:00p",
-              "period": "Fifth Period",
-              "subject": "Math",
-              "title": "(to be determined)"
-            },
-            {
-              "time": "12:30p",
               "period": "Lunch / Recess",
               "subject": "Lunch / Recess",
               "title": "Chef's Choice"
             },
             {
-              "time": "2:00p",
+              "time": "1:00p",
               "period": "Sixth Period",
-              "subject": "Science or Social Studies",
-              "title": "(to be determined)"
+              "subject": "Math",
+              "title": "IM G1 U6, Section B — Measure by Iterating up to 120 Length Units"
+            },
+            {
+              "time": "1:30p",
+              "period": "Seventh Period",
+              "subject": "Social Studies",
+              "title": "Citizens & community responsibilities"
+            },
+            {
+              "time": "2:00p",
+              "period": "Eighth Period",
+              "subject": "PE & Health/Safety",
+              "title": "Brain Break — Dance: Bring It Back (Moose Tube)"
             },
             {
               "time": "2:30p",
-              "period": "Seventh Period",
-              "subject": "Art or Music",
-              "title": "(to be determined)"
-            },
-            {
-              "time": "3:00p",
-              "period": "Eighth Period",
-              "subject": "Clean-up / Snack / Reading",
-              "title": "Clean-up / Snack / Reading"
+              "period": "Ninth Period",
+              "subject": "Art",
+              "title": "winter scene"
             }
           ]
         },
         {
           "day": "Friday",
-          "date": "2026-06-12",
-          "dateLabel": "June 12, 2026",
-          "schedule": [],
-          "note": "No school day scheduled"
+          "date": "2026-12-18",
+          "dateLabel": "December 18, 2026",
+          "dayNumber": 68,
+          "schedule": [
+            {
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "Morning Huddle",
+              "title": "Pledge of Allegiance · Calendar & Weather · Days of Note"
+            },
+            {
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "Faith & Devotion",
+              "title": "Whirl Kids Story Bible: Zephaniah's Joyful Song (p. 146)"
+            },
+            {
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "In the News",
+              "title": "New in the News"
+            },
+            {
+              "time": "10:00a",
+              "period": "Second Period",
+              "subject": "Spelling Words of the Week",
+              "title": "Spelling words for the week"
+            },
+            {
+              "time": "10:00a",
+              "period": "Second Period",
+              "subject": "Phonics",
+              "title": "(to be determined)"
+            },
+            {
+              "time": "10:30a",
+              "period": "Third Period",
+              "subject": "Reading",
+              "title": "Read book of choice"
+            },
+            {
+              "time": "11:00a",
+              "period": "Fourth Period",
+              "subject": "Writing & Handwriting",
+              "title": "How-to with sequence words"
+            },
+            {
+              "time": "11:30a",
+              "period": "Fifth Period",
+              "subject": "Tech / Digital Skills",
+              "title": "What I share / don’t share online; tag Advent days"
+            },
+            {
+              "time": "12:00p",
+              "period": "Lunch / Recess",
+              "subject": "Lunch / Recess",
+              "title": "Chef's Choice"
+            },
+            {
+              "time": "1:00p",
+              "period": "Sixth Period",
+              "subject": "Math",
+              "title": "IM G1 U6, Section B — Measure by Iterating up to 120 Length Units"
+            },
+            {
+              "time": "1:30p",
+              "period": "Seventh Period",
+              "subject": "History",
+              "title": "Past & present; how things change (8.3.1.C)"
+            },
+            {
+              "time": "2:00p",
+              "period": "Eighth Period",
+              "subject": "PE & Health/Safety",
+              "title": "Movement — Foot Skills: Kick and Chase Race"
+            },
+            {
+              "time": "2:30p",
+              "period": "Ninth Period",
+              "subject": "Music",
+              "title": "high/low review"
+            }
+          ]
         }
-      ],
-      "spelling": []
+      ]
+    },
+    {
+      "name": "Savannah",
+      "grade": "2nd Grade",
+      "days": [
+        {
+          "day": "Monday",
+          "date": "2026-12-14",
+          "dateLabel": "December 14, 2026",
+          "dayNumber": 64,
+          "schedule": [
+            {
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "Morning Huddle",
+              "title": "Pledge of Allegiance · Calendar & Weather · Days of Note"
+            },
+            {
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "Faith & Devotion",
+              "title": "Whirl Kids Story Bible: Malachi's Words (p. 150)"
+            },
+            {
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "Day of Note",
+              "title": "Geminids Meteor Shower Peak"
+            },
+            {
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "Roman Space Telescope Check-in",
+              "title": "Roman Space Telescope Check-in — #15"
+            },
+            {
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "In the News",
+              "title": "New in the News"
+            },
+            {
+              "time": "10:00a",
+              "period": "Second Period",
+              "subject": "Spelling Words of the Week",
+              "title": "Spelling words for the week"
+            },
+            {
+              "time": "10:00a",
+              "period": "Second Period",
+              "subject": "Phonics",
+              "title": "(to be determined)"
+            },
+            {
+              "time": "10:30a",
+              "period": "Third Period",
+              "subject": "Reading",
+              "title": "Read book of choice"
+            },
+            {
+              "time": "11:00a",
+              "period": "Fourth Period",
+              "subject": "Writing & Handwriting",
+              "title": "Informative w/ a closing · Print refinement"
+            },
+            {
+              "time": "11:30a",
+              "period": "Fifth Period",
+              "subject": "Tech / Digital Skills",
+              "title": "Next lesson on typing.com"
+            },
+            {
+              "time": "11:30a",
+              "period": "Fifth Period",
+              "subject": "Tech / Digital Skills",
+              "title": "(to be determined)"
+            },
+            {
+              "time": "12:00p",
+              "period": "Lunch / Recess",
+              "subject": "Lunch / Recess",
+              "title": "Chef's Choice"
+            },
+            {
+              "time": "1:00p",
+              "period": "Sixth Period",
+              "subject": "Math",
+              "title": "IM G2 U3, Section A, Lesson 1: Standard Units of Measure"
+            },
+            {
+              "time": "1:00p",
+              "period": "Sixth Period",
+              "subject": "Math",
+              "title": "IM G2 U3, Section A, Lesson 2: Measure in Centimeters"
+            },
+            {
+              "time": "1:00p",
+              "period": "Sixth Period",
+              "subject": "Math",
+              "title": "Elementary Math Step 5 — Subtraction to 100"
+            },
+            {
+              "time": "1:30p",
+              "period": "Seventh Period",
+              "subject": "Social Studies",
+              "title": "Tuttle twins Americas Story 1215-1776 cont."
+            },
+            {
+              "time": "1:30p",
+              "period": "Seventh Period",
+              "subject": "Science",
+              "title": "(to be determined)"
+            },
+            {
+              "time": "1:30p",
+              "period": "Seventh Period",
+              "subject": "Science",
+              "title": "Kitchen Chemistry"
+            },
+            {
+              "time": "1:30p",
+              "period": "Seventh Period",
+              "subject": "Science",
+              "title": "Why leaves change color"
+            },
+            {
+              "time": "2:00p",
+              "period": "Eighth Period",
+              "subject": "PE & Health/Safety",
+              "title": "NEX Movement Game"
+            },
+            {
+              "time": "2:00p",
+              "period": "Eighth Period",
+              "subject": "PE & Health/Safety",
+              "title": "Health & Safety — Healthy Eating & School Lunch"
+            },
+            {
+              "time": "2:00p",
+              "period": "Eighth Period",
+              "subject": "PE & Health/Safety",
+              "title": "Health & Safety — Sleep"
+            },
+            {
+              "time": "2:30p",
+              "period": "Ninth Period",
+              "subject": "Music",
+              "title": "dynamics"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "date": "2026-12-15",
+          "dateLabel": "December 15, 2026",
+          "dayNumber": 65,
+          "schedule": [
+            {
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "Morning Huddle",
+              "title": "Pledge of Allegiance · Calendar & Weather · Days of Note"
+            },
+            {
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "Faith & Devotion",
+              "title": "Whirl Kids Story Bible: Jesus Blesses Children (p. 246)"
+            },
+            {
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "In the News",
+              "title": "New in the News"
+            },
+            {
+              "time": "10:00a",
+              "period": "Second Period",
+              "subject": "Spelling Words of the Week",
+              "title": "Spelling words for the week"
+            },
+            {
+              "time": "10:00a",
+              "period": "Second Period",
+              "subject": "Phonics",
+              "title": "(to be determined)"
+            },
+            {
+              "time": "10:30a",
+              "period": "Third Period",
+              "subject": "Reading",
+              "title": "Read book of choice"
+            },
+            {
+              "time": "11:00a",
+              "period": "Fourth Period",
+              "subject": "Writing & Handwriting",
+              "title": "Informative w/ a closing · Print refinement"
+            },
+            {
+              "time": "11:30a",
+              "period": "Fifth Period",
+              "subject": "Tech / Digital Skills",
+              "title": "Private info: share smart; tag Advent & holidays"
+            },
+            {
+              "time": "12:00p",
+              "period": "Lunch / Recess",
+              "subject": "Lunch / Recess",
+              "title": "Chef's Choice"
+            },
+            {
+              "time": "1:00p",
+              "period": "Sixth Period",
+              "subject": "Math",
+              "title": "IM G2 U3, Section A, Lesson 3: Create and Use a Ruler"
+            },
+            {
+              "time": "1:30p",
+              "period": "Seventh Period",
+              "subject": "History",
+              "title": "Tuttle twins Americas Story 1215-1776 cont."
+            },
+            {
+              "time": "2:00p",
+              "period": "Eighth Period",
+              "subject": "PE & Health/Safety",
+              "title": "Movement — Foot Skills: Red Light Green Light"
+            },
+            {
+              "time": "2:30p",
+              "period": "Ninth Period",
+              "subject": "Art",
+              "title": "winter landscape"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "date": "2026-12-16",
+          "dateLabel": "December 16, 2026",
+          "dayNumber": 66,
+          "schedule": [
+            {
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "Morning Huddle",
+              "title": "Pledge of Allegiance · Calendar & Weather · Days of Note"
+            },
+            {
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "Faith & Devotion",
+              "title": "Whirl Kids Story Bible: Jews and Gentiles (p. 374)"
+            },
+            {
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "In the News",
+              "title": "New in the News"
+            },
+            {
+              "time": "10:00a",
+              "period": "Second Period",
+              "subject": "Spelling Words of the Week",
+              "title": "Spelling words for the week"
+            },
+            {
+              "time": "10:00a",
+              "period": "Second Period",
+              "subject": "Phonics",
+              "title": "(to be determined)"
+            },
+            {
+              "time": "10:30a",
+              "period": "Third Period",
+              "subject": "Reading",
+              "title": "Read book of choice"
+            },
+            {
+              "time": "11:00a",
+              "period": "Fourth Period",
+              "subject": "Writing & Handwriting",
+              "title": "Informative w/ a closing · Print refinement"
+            },
+            {
+              "time": "11:30a",
+              "period": "Fifth Period",
+              "subject": "Tech / Digital Skills",
+              "title": "Private info: share smart; tag Advent & holidays"
+            },
+            {
+              "time": "12:00p",
+              "period": "Lunch / Recess",
+              "subject": "Lunch / Recess",
+              "title": "Chef's Choice"
+            },
+            {
+              "time": "1:00p",
+              "period": "Sixth Period",
+              "subject": "Math",
+              "title": "IM G2 U3, Section A, Lesson 4: Measure and Estimate in Centimeters"
+            },
+            {
+              "time": "1:30p",
+              "period": "Seventh Period",
+              "subject": "Science",
+              "title": "Where water is found (solid & liquid)"
+            },
+            {
+              "time": "2:00p",
+              "period": "Eighth Period",
+              "subject": "PE & Health/Safety",
+              "title": "Health & Safety — Conflict Resolution"
+            },
+            {
+              "time": "2:30p",
+              "period": "Ninth Period",
+              "subject": "Music",
+              "title": "sing rounds"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "date": "2026-12-17",
+          "dateLabel": "December 17, 2026",
+          "dayNumber": 67,
+          "schedule": [
+            {
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "Morning Huddle",
+              "title": "Pledge of Allegiance · Calendar & Weather · Days of Note"
+            },
+            {
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "Faith & Devotion",
+              "title": "Spark Story Bible: Mary Visits Elizabeth (p. 192)"
+            },
+            {
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "Day of Note",
+              "title": "Wright Brothers Day"
+            },
+            {
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "In the News",
+              "title": "New in the News"
+            },
+            {
+              "time": "10:00a",
+              "period": "Second Period",
+              "subject": "Spelling Words of the Week",
+              "title": "Spelling words for the week"
+            },
+            {
+              "time": "10:00a",
+              "period": "Second Period",
+              "subject": "Phonics",
+              "title": "(to be determined)"
+            },
+            {
+              "time": "10:30a",
+              "period": "Third Period",
+              "subject": "Reading",
+              "title": "Read book of choice"
+            },
+            {
+              "time": "11:00a",
+              "period": "Fourth Period",
+              "subject": "Writing & Handwriting",
+              "title": "Informative w/ a closing · Print refinement"
+            },
+            {
+              "time": "11:30a",
+              "period": "Fifth Period",
+              "subject": "Tech / Digital Skills",
+              "title": "Private info: share smart; tag Advent & holidays"
+            },
+            {
+              "time": "12:00p",
+              "period": "Lunch / Recess",
+              "subject": "Lunch / Recess",
+              "title": "Chef's Choice"
+            },
+            {
+              "time": "1:00p",
+              "period": "Sixth Period",
+              "subject": "Math",
+              "title": "IM G2 U3, Section A, Lesson 5: Measure in Meters"
+            },
+            {
+              "time": "1:30p",
+              "period": "Seventh Period",
+              "subject": "Social Studies",
+              "title": "Citizenship: rights & responsibilities"
+            },
+            {
+              "time": "2:00p",
+              "period": "Eighth Period",
+              "subject": "PE & Health/Safety",
+              "title": "Brain Break — Dance: Bring It Back (Moose Tube)"
+            },
+            {
+              "time": "2:30p",
+              "period": "Ninth Period",
+              "subject": "Art",
+              "title": "snowflakes & symmetry"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "date": "2026-12-18",
+          "dateLabel": "December 18, 2026",
+          "dayNumber": 68,
+          "schedule": [
+            {
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "Morning Huddle",
+              "title": "Pledge of Allegiance · Calendar & Weather · Days of Note"
+            },
+            {
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "Faith & Devotion",
+              "title": "Whirl Kids Story Bible: Zephaniah's Joyful Song (p. 146)"
+            },
+            {
+              "time": "9:30a",
+              "period": "First Period",
+              "subject": "In the News",
+              "title": "New in the News"
+            },
+            {
+              "time": "10:00a",
+              "period": "Second Period",
+              "subject": "Spelling Words of the Week",
+              "title": "Spelling words for the week"
+            },
+            {
+              "time": "10:00a",
+              "period": "Second Period",
+              "subject": "Phonics",
+              "title": "(to be determined)"
+            },
+            {
+              "time": "10:30a",
+              "period": "Third Period",
+              "subject": "Reading",
+              "title": "Read book of choice"
+            },
+            {
+              "time": "11:00a",
+              "period": "Fourth Period",
+              "subject": "Writing & Handwriting",
+              "title": "Narrative w/ feelings & dialogue · Cursive: words & names"
+            },
+            {
+              "time": "11:30a",
+              "period": "Fifth Period",
+              "subject": "Tech / Digital Skills",
+              "title": "Private info: share smart; tag Advent & holidays"
+            },
+            {
+              "time": "12:00p",
+              "period": "Lunch / Recess",
+              "subject": "Lunch / Recess",
+              "title": "Chef's Choice"
+            },
+            {
+              "time": "1:00p",
+              "period": "Sixth Period",
+              "subject": "Math",
+              "title": "IM G2 U3, Section C — Line Plots"
+            },
+            {
+              "time": "1:30p",
+              "period": "Seventh Period",
+              "subject": "History",
+              "title": "Past & present; sources of history (8.1.2.C)"
+            },
+            {
+              "time": "2:00p",
+              "period": "Eighth Period",
+              "subject": "PE & Health/Safety",
+              "title": "Movement — Foot Skills: Kick and Chase Race"
+            },
+            {
+              "time": "2:30p",
+              "period": "Ninth Period",
+              "subject": "Music",
+              "title": "sing rounds"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
