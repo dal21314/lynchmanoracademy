@@ -4,7 +4,7 @@
   "weekStart": "2026-12-21",
   "weekEnd": "2026-12-25",
   "weekLabel": "Week of December 21, 2026 – December 25, 2026",
-  "generatedAt": "2026-12-20T23:39:37.036Z",
+  "generatedAt": "2026-12-21T02:52:03.873Z",
   "students": [
     {
       "name": "Collin",
@@ -357,106 +357,14 @@
           "date": "2026-12-24",
           "dateLabel": "December 24, 2026",
           "dayNumber": 0,
-          "schedule": [
-            {
-              "time": "9:30a",
-              "period": "First Period",
-              "subject": "Morning Huddle",
-              "title": "Pledge of Allegiance · Calendar & Weather · Days of Note"
-            },
-            {
-              "time": "9:30a",
-              "period": "First Period",
-              "subject": "Day of Note",
-              "title": "Christmas Eve"
-            },
-            {
-              "time": "9:30a",
-              "period": "First Period",
-              "subject": "In the News",
-              "title": "New in the News"
-            },
-            {
-              "time": "12:00p",
-              "period": "Lunch / Recess",
-              "subject": "Lunch / Recess",
-              "title": "Chef's Choice"
-            }
-          ]
+          "schedule": []
         },
         {
           "day": "Friday",
           "date": "2026-12-25",
           "dateLabel": "December 25, 2026",
           "dayNumber": 0,
-          "schedule": [
-            {
-              "time": "9:30a",
-              "period": "First Period",
-              "subject": "Morning Huddle",
-              "title": "Kindness"
-            },
-            {
-              "time": "9:30a",
-              "period": "First Period",
-              "subject": "Day of Note",
-              "title": "Christmas Day"
-            },
-            {
-              "time": "10:00a",
-              "period": "Second Period",
-              "subject": "Spelling & Phonics",
-              "title": "Review r-controlled"
-            },
-            {
-              "time": "10:30a",
-              "period": "Third Period",
-              "subject": "Reading",
-              "title": "Reading with expression"
-            },
-            {
-              "time": "11:00a",
-              "period": "Fourth Period",
-              "subject": "Writing & Handwriting",
-              "title": "Revise a narrative"
-            },
-            {
-              "time": "11:30a",
-              "period": "Fifth Period",
-              "subject": "Tech / Digital Skills",
-              "title": "What is the internet? (simple)"
-            },
-            {
-              "time": "12:00p",
-              "period": "Lunch / Recess",
-              "subject": "Lunch / Recess",
-              "title": "Chef's Choice"
-            },
-            {
-              "time": "1:00p",
-              "period": "Sixth Period",
-              "subject": "Math",
-              "title": "Math Fundamentals Step 6 — Adding to 20"
-            },
-            {
-              "time": "1:30p",
-              "period": "Seventh Period",
-              "subject": "Science",
-              "title": "Daylight & the time of year (seasons)"
-            },
-            {
-              "time": "2:00p",
-              "period": "Eighth Period",
-              "subject": "PE & Health/Safety",
-              "title": "PE: relay games · Health: helping & cooperation (SEL 16.3)"
-            },
-            {
-              "time": "2:30p",
-              "period": "Ninth Period",
-              "subject": "Art",
-              "title": "portrait of feelings"
-            }
-          ]
+          "schedule": []
         }
       ]
     },
@@ -781,106 +689,14 @@
           "date": "2026-12-24",
           "dateLabel": "December 24, 2026",
           "dayNumber": 0,
-          "schedule": [
-            {
-              "time": "9:30a",
-              "period": "First Period",
-              "subject": "Morning Huddle",
-              "title": "Pledge of Allegiance · Calendar & Weather · Days of Note"
-            },
-            {
-              "time": "9:30a",
-              "period": "First Period",
-              "subject": "Day of Note",
-              "title": "Christmas Eve"
-            },
-            {
-              "time": "9:30a",
-              "period": "First Period",
-              "subject": "In the News",
-              "title": "New in the News"
-            },
-            {
-              "time": "12:00p",
-              "period": "Lunch / Recess",
-              "subject": "Lunch / Recess",
-              "title": "Chef's Choice"
-            }
-          ]
+          "schedule": []
         },
         {
           "day": "Friday",
           "date": "2026-12-25",
           "dateLabel": "December 25, 2026",
           "dayNumber": 0,
-          "schedule": [
-            {
-              "time": "9:30a",
-              "period": "First Period",
-              "subject": "Morning Huddle",
-              "title": "Kindness"
-            },
-            {
-              "time": "9:30a",
-              "period": "First Period",
-              "subject": "Day of Note",
-              "title": "Christmas Day"
-            },
-            {
-              "time": "10:00a",
-              "period": "Second Period",
-              "subject": "Spelling & Phonics",
-              "title": "Prefixes & suffixes review"
-            },
-            {
-              "time": "10:30a",
-              "period": "Third Period",
-              "subject": "Reading",
-              "title": "Compare & contrast points"
-            },
-            {
-              "time": "11:00a",
-              "period": "Fourth Period",
-              "subject": "Writing & Handwriting",
-              "title": "Opinion w/ 2+ reasons & closing · Cursive: short sentences"
-            },
-            {
-              "time": "11:30a",
-              "period": "Fifth Period",
-              "subject": "Tech / Digital Skills",
-              "title": "Searching for information (intro)"
-            },
-            {
-              "time": "12:00p",
-              "period": "Lunch / Recess",
-              "subject": "Lunch / Recess",
-              "title": "Chef's Choice"
-            },
-            {
-              "time": "1:00p",
-              "period": "Sixth Period",
-              "subject": "Math",
-              "title": "Elementary Math Step 6 — Subtraction within 100"
-            },
-            {
-              "time": "1:30p",
-              "period": "Seventh Period",
-              "subject": "Science",
-              "title": "Earth & matter review"
-            },
-            {
-              "time": "2:00p",
-              "period": "Eighth Period",
-              "subject": "PE & Health/Safety",
-              "title": "PE: relay games · Health: helping & cooperation (SEL 16.3)"
-            },
-            {
-              "time": "2:30p",
-              "period": "Ninth Period",
-              "subject": "Art",
-              "title": "pattern & design"
-            }
-          ]
+          "schedule": []
         }
       ]
     }
